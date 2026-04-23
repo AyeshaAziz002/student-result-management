@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Details</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Student Result Management System</h1>
+    <h2>Enter Student Details</h2>
+
+    <form action="/marks" method="post">
+
+        <label>Student Name:</label>
+        <input type="text" name="name" required>
+
+        <label>Roll Number:</label>
+        <input type="text" name="roll" required>
+
+        <label>Division:</label>
+        <input type="text" name="division" required>
+
+        <label>Semester:</label>
+        <input type="text" name="semester" required>
+
+        <button type="submit">Next</button>
+    </form>
+
+</div>
+
+</body>
+</html>

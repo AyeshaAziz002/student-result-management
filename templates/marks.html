@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Enter Marks</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Student Result Management System</h1>
+    <h2>Enter Marks</h2>
+
+    <form action="/result" method="post">
+
+        <input type="hidden" name="name" value="{{ name }}">
+        <input type="hidden" name="roll" value="{{ roll }}">
+        <input type="hidden" name="division" value="{{ division }}">
+        <input type="hidden" name="semester" value="{{ semester }}">
+
+        <p><strong>Name:</strong> {{ name }}</p>
+        <p><strong>Roll Number:</strong> {{ roll }}</p>
+        <p><strong>Division:</strong> {{ division }}</p>
+        <p><strong>Semester:</strong> {{ semester }}</p>
+
+        <label>Mathematics:</label>
+        <input type="number" name="maths" required>
+
+        <label>Science:</label>
+        <input type="number" name="science" required>
+
+        <label>English:</label>
+        <input type="number" name="english" required>
+
+        <button type="submit">Calculate Result</button>
+    </form>
+</div>
+
+</body>
+</html>

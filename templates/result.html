@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Final Result</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>Student Result Management System</h1>
+    <h2>Final Result</h2>
+
+    <p><strong>Student Name:</strong> {{ name }}</p>
+    <p><strong>Roll Number:</strong> {{ roll }}</p>
+    <p><strong>Division:</strong> {{ division }}</p>
+    <p><strong>Semester:</strong> {{ semester }}</p>
+
+    <hr>
+
+    <p><strong>Mathematics:</strong> {{ maths }}</p>
+    <p><strong>Science:</strong> {{ science }}</p>
+    <p><strong>English:</strong> {{ english }}</p>
+
+    <hr>
+
+    <p><strong>Total Marks:</strong> {{ total }}</p>
+    <p><strong>Percentage:</strong> {{ percentage }}%</p>
+    <p><strong>Grade:</strong> {{ grade }}</p>
+    <p><strong>Result Status:</strong> {{ status }}</p>
+    <p><strong>Remarks:</strong> {{ remarks }}</p>
+
+    <a href="/">Start Again</a>
+</div>
+
+</body>
+</html>
