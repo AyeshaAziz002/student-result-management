@@ -10,16 +10,16 @@ pipeline {
 
         stage('Build Docker Image') {
             steps {
-                sh 'sudo docker build -t student-result-app .'
+                sh 'docker build -t student-result-app .'
             }
         }
 
         stage('Run Docker Container') {
             steps {
                 sh '''
-                sudo docker stop student-app || true
-                sudo docker rm student-app || true
-                sudo docker run -d -p 5000:5000 --name student-app student-result-app
+                docker stop student-app || true
+                docker rm student-app || true
+                docker run -d -p 5000:5000 --name student-app student-result-app
                 '''
             }
         }
